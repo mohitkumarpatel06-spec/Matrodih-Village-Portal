@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Matrodih (Tehsil Durg, District Durg, Chhattisgarh, PIN 491107) gaon ki zaroori jankari, Gram Sabha, festivals, suvidhayein aur learning & gramin seva portals." />
+  <title>Hamara Gaon, Hamari Pehchan — Matrodih</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --surface-alt: #eef3f0;
+      --text: #16221b;
+      --muted: #526359;
+      --primary: #14532d;
+      --primary-hover: #166534;
+      --accent: #0f766e;
+      --border: #dce5df;
+      --radius: 14px;
+      --shadow: 0 6px 20px rgba(20, 40, 28, 0.06);
+      --container: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* AdSense Safe Slot */
+    .ad-slot-wrap {
+      margin: 18px auto;
+      max-width: var(--container);
+      padding: 0 16px;
+    }
+
+    .ad-slot {
+      min-height: 76px;
+      background: var(--surface-alt);
+      border: 1px dashed #c2d1c8;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      padding: 10px;
+    }
+
+    /* Header / Top Navigation */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 12px;
+      padding-top: 6px;
+      padding-bottom: 6px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--primary);
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-weight: 850;
+      font-size: 1.42rem;
+      letter-spacing: 0.2px;
+      color: var(--primary);
+    }
+
+    .brand-tagline {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    nav.desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      flex-wrap: wrap;
+    }
+
+    nav.desktop-nav a {
+      color: var(--text);
+      padding: 6px 2px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    nav.desktop-nav a:hover {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    nav.desktop-nav a.nav-portal-btn {
+      background: var(--surface-alt);
+      color: var(--primary);
+      padding: 6px 11px;
+      border-radius: 8px;
+      border-bottom: none;
+      font-weight: 600;
+    }
+
+    nav.desktop-nav a.nav-portal-btn:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .menu-toggle {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px 16px;
+      gap: 6px;
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-weight: 500;
+    }
+
+    .mobile-drawer a:hover {
+      background: var(--surface-alt);
+      color: var(--primary);
+    }
+
+    /* Swagat Line Between AdSense Box & Fairy Tale Box */
+    .swagat-strip {
+      margin: 14px auto 12px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: linear-gradient(90deg, #e6f4ea 0%, #e0f2fe 52%, #fef3c7 100%);
+      border: 1px solid #b7dfc4;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(20, 83, 45, 0.06);
+    }
+
+    .swagat-line {
+      font-size: 1.24rem;
+      font-weight: 800;
+      line-height: 1.45;
+      background: linear-gradient(90deg, #14532d 0%, #0f766e 50%, #b45309 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Stylish Fairy Tale Box */
+    .fairy-tale-box {
+      margin: 0 auto 16px;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #fffdf7 0%, #f0fdf4 55%, #eff6ff 100%);
+      border: 1px solid #cce3d5;
+      border-left: 5px solid #0f766e;
+      box-shadow: 0 8px 22px rgba(15, 118, 110, 0.08);
+      position: relative;
+    }
+
+    .fairy-tale-text p {
+      font-size: 0.98rem;
+      line-height: 1.75;
+      color: #1f2e26;
+      margin-bottom: 10px;
+    }
+
+    .fairy-tale-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Professional Showcase Image Frame Between Story Box & Village Info */
+    .village-showcase-figure {
+      margin: 0 auto 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: 0 10px 26px rgba(20, 40, 28, 0.08);
+      overflow: hidden;
+    }
+
+    .village-showcase-img-wrap {
+      position: relative;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--surface-alt);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .village-showcase-img-wrap img {
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .village-showcase-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 10px 6px 2px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .village-showcase-caption strong {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* Plain Text Flow Without Box */
+    .plain-village-flow {
+      padding: 8px 4px 8px;
+      color: var(--text);
+    }
+
+    .plain-village-flow p {
+      font-size: 1.02rem;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .plain-village-flow p:last-child {
+      margin-bottom: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-alt);
+    }
+
+    .btn-dark {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-dark:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.86rem;
+    }
+
+    /* Sections */
+    section.block {
+      padding: 28px 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-size: 1.32rem;
+      color: var(--text);
+      font-weight: 750;
+    }
+
+    .section-head span {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Featured 2 Websites */
+    .portals-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .portal-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .portal-card.secondary {
+      border-left-color: var(--accent);
+    }
+
+    .portal-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .portal-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .portal-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 3px;
+    }
+
+    .portal-card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    /* Cards & Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-card {
+      text-align: center;
+      padding: 16px 12px;
+    }
+
+    .stat-value {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .card-meta {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Feedback Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: 2px solid rgba(20, 83, 45, 0.25);
+      border-color: var(--primary);
+    }
+
+    .form-status {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Policy Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 18, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border-radius: var(--radius);
+      max-width: 640px;
+      width: 100%;
+      max-height: 82vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      gap: 10px;
+    }
+
+    .modal-head h3 {
+      font-size: 1.2rem;
+    }
+
+    .close-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      border-radius: 8px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .modal-body p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer.site-footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 28px 0 22px;
+      margin-top: 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-bottom: 18px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 0.88rem;
+      text-decoration: underline;
+    }
+
+    .footer-links button:hover {
+      color: var(--primary);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Desktop Breakpoints */
+    @media (min-width: 768px) {
+      .container, .ad-slot-wrap {
+        padding: 0 24px;
+      }
+
+      .brand-title {
+        font-size: 1.62rem;
+      }
+
+      .brand-tagline {
+        font-size: 0.83rem;
+      }
+
+      nav.desktop-nav {
+        display: flex;
+      }
+
+      .menu-toggle, .mobile-drawer {
+        display: none !important;
+      }
+
+      .swagat-strip {
+        margin: 16px auto 14px;
+        padding: 16px 24px;
+      }
+
+      .swagat-line {
+        font-size: 1.52rem;
+      }
+
+      .fairy-tale-box {
+        margin: 0 auto 20px;
+        padding: 22px 26px;
+      }
+
+      .fairy-tale-text p {
+        font-size: 1.04rem;
+        line-height: 1.78;
+      }
+
+      .village-showcase-figure {
+        margin: 0 auto 20px;
+        padding: 14px;
+      }
+
+      .plain-village-flow {
+        padding: 10px 6px 10px;
+      }
+
+      .plain-village-flow p {
+        font-size: 1.1rem;
+        line-height: 1.78;
+        margin-bottom: 14px;
+      }
+
+      .portals-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .form-grid .full-span {
+        grid-column: 1 / -1;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.5fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-badge" id="brandBadge">M</span>
+        <span class="brand-text">
+          <span class="brand-title" id="headerVillageName">Matrodih</span>
+          <span class="brand-tagline" id="headerTagline">Hamara Gaon, Hamari Pehchan — Matrodih</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <a href="#top">Home</a>
+        <a href="#notices">Gram Sabha</a>
+        <a href="#schemes">Festivals</a>
+        <a href="#directory">gallery</a>
+        <a href="#portals" id="navSite2Link" class="nav-portal-btn" target="_blank" rel="noopener noreferrer">Gramin Seva Portal</a>
+        <a href="#portals" id="navSite1Link" class="nav-portal-btn" target="_blank" rel="noopener noreferrer">For learning</a>
+        <a href="#feedback">Contact</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu kholein" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#top" class="drawer-link">Home</a>
+      <a href="#notices" class="drawer-link">Gram Sabha</a>
+      <a href="#schemes" class="drawer-link">Festivals</a>
+      <a href="#directory" class="drawer-link">gallery</a>
+      <a href="#portals" id="drawerSite2Link" class="drawer-link" target="_blank" rel="noopener noreferrer">Gramin Seva Portal</a>
+      <a href="#portals" id="drawerSite1Link" class="drawer-link" target="_blank" rel="noopener noreferrer">For learning</a>
+      <a href="#feedback" class="drawer-link">Contact</a>
+    </div>
+  </header>
+
+  <!-- AdSense Safe Slot 1 (Below Header) -->
+  <div class="ad-slot-wrap">
+    <div class="ad-slot" id="adSlotTop">AdSense Space (Header Below)</div>
+  </div>
+
+  <main id="top">
+    <!-- Swagat Line Between AdSense Box & Fairy Tale Box -->
+    <div class="container">
+      <div class="swagat-strip">
+        <p class="swagat-line" id="swagatLineText">
+          मातरोडीह गाँव के डिजिटल पोर्टल पर आप सभी ग्रामवासियों, मित्रों और आगंतुकों का हार्दिक स्वागत है।
+        </p>
+      </div>
+    </div>
+
+    <!-- Stylish Fairy Tale Box -->
+    <div class="container">
+      <section class="fairy-tale-box" id="fairyTaleSection" aria-label="मातरोडीह की कहानी">
+        <div class="fairy-tale-text">
+          <p>
+            छत्तीसगढ़ के दुर्ग जिले की धरती पर एक शांत और हरा-भरा गाँव है—<strong>मातरोडीह</strong>। यहाँ की हर सुबह खेतों की मेड़ों से उठती ठंडी हवा और दूर से आती हल्की-सी सरसराहट के साथ शुरू होती है, मानो धरती खुद अपने बच्चों को जगा रही हो। कहते हैं कि एक समय ऐसा भी था जब मातरोडीह की गलियों में हर घर से ज्ञान और संस्कार की रोशनी निकलती थी, क्योंकि यहाँ के अधिकतर लोग शिक्षक थे और अपने शब्दों व कर्मों से पूरी पीढ़ी को राह दिखाते थे।
+          </p>
+          <p>
+            मातरोडीह के चारों ओर फैली उपजाऊ ज़मीन और खुले आसमान के नीचे जब मानसून की पहली बूँदें गिरती हैं, तो गाँव की मिट्टी से ऐसी सौंधी खुशबू उठती है कि लगता है मानो किसी जादुई पिटारे का ढक्कन खुल गया हो। हरेली और पोला के दिनों में जब बैलों को सजाया जाता है और खेतों की हरियाली लहराती है, तब गाँव वालों को लगता है कि प्रकृति और इंसान के बीच कोई पुराना, अटूट वचन फिर से जीवित हो उठता है। यहाँ की शामों में एक अजीब-सी शांति और अपनापन घुल जाता है।
+          </p>
+          <p>
+            इस गाँव की सबसे अनोखी बात यह है कि यहाँ की कहानी सिर्फ पुरानी किताबों या बीते दिनों तक सीमित नहीं है। समय के साथ जब गाँव के हाथों में नई रोशनी और नए साधन आए, तो मातरोडीह की परंपरा और आधुनिकता एक साथ चलने लगते हैं—जैसे एक ऐसी परियों की कहानी, जहाँ जादू किसी छड़ी से नहीं, बल्कि मेहनत, आपसी मेल-जोल और अपने गाँव को आगे बढ़ाने के सपनों से होता है।
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <!-- Professional Village Image Frame Between Fairy Tale Box & Plain Village Info -->
+    <div class="container">
+      <figure class="village-showcase-figure" id="villageShowcaseFigure">
+        <div class="village-showcase-img-wrap">
+          <img
+            id="villageShowcaseImg"
+            src="https://drive.google.com/thumbnail?id=19ekehUUB6IMsm4jenLW_EHW7awX586XZ&sz=w1600"
+            alt="हमारा गाँव मातरोडीह — दुर्ग, छत्तीसगढ़"
+            loading="eager"
+            onerror="if(!this.dataset.triedFallback){this.dataset.triedFallback='1';this.src='https://lh3.googleusercontent.com/d/19ekehUUB6IMsm4jenLW_EHW7awX586XZ';}"
+          />
+        </div>
+        <figcaption class="village-showcase-caption">
+          <span><strong>हमारा गाँव मातरोडीह</strong> — ग्राम पंचायत कातरो, दुर्ग (छत्तीसगढ़)</span>
+          <span>पिन कोड: 491107</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- Plain Village Info Flow (No Separate Box, Updated per VillageInfo) -->
+    <div class="container">
+      <div class="plain-village-flow" id="plainVillageInfo">
+        <p>
+          मातरोडीह गाँव छत्तीसगढ़ राज्य के दुर्ग जिले की दुर्ग तहसील और विकासखंड में स्थित है, जो ग्राम पंचायत कातरो के अंतर्गत आता है (पिन कोड 491107, एलजीडी कोड 442600)। यह गाँव दुर्ग-ग्रामीण विधानसभा और दुर्ग लोकसभा क्षेत्र के तहत आता है।
+        </p>
+        <p>
+          विलेजइन्फो के अनुसार मातरोडीह का कुल क्षेत्रफल लगभग 258.14 हेक्टेयर (2.58 वर्ग किलोमीटर) है, जिसमें लगभग 198.05 हेक्टेयर शुद्ध बोया गया क्षेत्र शामिल है; जनगणना 2011 के अनुसार यहाँ 168 परिवार और 757 जनसंख्या (382 पुरुष और 375 महिला) तथा 79.71% साक्षरता दर दर्ज है।
+        </p>
+        <p>
+          मातरोडीह के आसपास कातरो, रिसामा और पाउवारा स्थित हैं, तथा नजदीकी शहर उतई लगभग 8 किमी और दुर्ग लगभग 18 किमी दूर है।
+        </p>
+      </div>
+    </div>
+
+    <!-- Gaon ki Ek Jhalak -->
+    <section class="block" style="padding-top: 6px;">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="card stat-card">
+            <div class="stat-value" id="statVillagers">757</div>
+            <div class="stat-label">कुल जनसंख्या (जनगणना 2011)</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value" id="statFamilies">168</div>
+            <div class="stat-label">कुल परिवार</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value" id="statLiteracy">79.71%</div>
+            <div class="stat-label">साक्षरता दर</div>
+          </div>
+          <div class="card stat-card">
+            <div class="stat-value" id="statArea">258.14 हेक्टेयर</div>
+            <div class="stat-label">कुल क्षेत्रफल (पिन 491107)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured 2 Websites Section -->
+    <section class="block" id="portals">
+      <div class="container">
+        <div class="portals-grid">
+          <article class="portal-card">
+            <div>
+              <div class="portal-top">
+                <div class="portal-icon">01</div>
+                <div>
+                  <h3 id="site1Name">For Learning</h3>
+                  <span class="badge" style="margin-bottom:0;">Shiksha Portal</span>
+                </div>
+              </div>
+              <p id="site1Desc" style="margin-top: 10px;">
+                CGBSE Class 1 to 10 ke vidyarthiyon ke liye adhyayan aur abhyas manch.
+              </p>
+            </div>
+            <div>
+              <a id="site1Link" href="#portals" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">
+                Portal Kholein →
+              </a>
+            </div>
+          </article>
+
+          <article class="portal-card secondary">
+            <div>
+              <div class="portal-top">
+                <div class="portal-icon">02</div>
+                <div>
+                  <h3 id="site2Name">Gramin Seva Portal</h3>
+                  <span class="badge" style="margin-bottom:0;">Samuh &amp; Samiti</span>
+                </div>
+              </div>
+              <p id="site2Desc" style="margin-top: 10px;">
+                Bachat samuh aur samiti prabandhan ke liye digital seva vyavastha.
+              </p>
+            </div>
+            <div>
+              <a id="site2Link" href="#portals" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">
+                Portal Kholein →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gaon Parichay -->
+    <section class="block" id="about-village">
+      <div class="container">
+        <div class="card">
+          <div class="section-head" style="margin-bottom: 10px;">
+            <h2>Matrodih Gaon ka Parichay</h2>
+            <span id="villageAddressText">Gram Panchayat Katro, Tehsil &amp; Block Durg, Dist. Durg, Chhattisgarh - 491107</span>
+          </div>
+          <p id="aboutVillageText">
+            Matrodih gaon Chhattisgarh rajya ke Durg zile ki Durg tehsil aur development block mein sthit hai, jo Gram Panchayat Katro ke antargat aata hai (LGD Code: 442600, PIN: 491107). VillageInfo ke anusaar gaon ka kul kshetrafal 258.14 hectare (2.58 sq. km) hai, jisme lagbhag 198.05 hectare net sown area shamil hai. Census 2011 ke anusaar yahan kul 168 parivar aur 757 jansankhya (382 purush aur 375 mahila) darj hain, tatha saksharta dar 79.71% (542 sakshar) hai. Gaon ke nazdeek Katro, Risama aur Pauwara sthit hain, jabki nazdeeki shehar Utai lagbhag 8 km aur Durg lagbhag 18 km door hai.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AdSense Safe Slot 2 (Mid Page) -->
+    <div class="ad-slot-wrap">
+      <div class="ad-slot" id="adSlotMid">AdSense Space (Content Mid)</div>
+    </div>
+
+    <!-- Gram Sabha / Taza Soochana -->
+    <section class="block" id="notices">
+      <div class="container">
+        <div class="section-head">
+          <h2>Gram Sabha aur Taza Soochana</h2>
+          <span>Panchayat aur gaon updates</span>
+        </div>
+        <div class="grid-3" id="noticesContainer">
+          <article class="card">
+            <span class="badge">Gram Sabha</span>
+            <h3>Gram Panchayat Katro &amp; Matrodih</h3>
+            <p>Matrodih gaon Gram Panchayat Katro, Durg-Rural Vidhan Sabha aur Durg Lok Sabha kshetra ke antargat aata hai.</p>
+            <div class="card-meta">LGD Code: 442600 | PIN: 491107</div>
+          </article>
+          <article class="card">
+            <span class="badge">Sampark &amp; Yatra</span>
+            <h3>Nazdeeki Sthan aur Aavagaman</h3>
+            <p>Utai lagbhag 8 km aur Durg lagbhag 18 km door hai, tatha aas-paas Katro, Risama aur Pauwara sthit hain.</p>
+            <div class="card-meta">Katro | Risama | Pauwara</div>
+          </article>
+          <article class="card">
+            <span class="badge">Krishi &amp; Bhumi</span>
+            <h3>Kshetrafal aur Krishi Vivaran</h3>
+            <p>Kul kshetrafal 258.14 hectare hai, jisme lagbhag 198.05 hectare net sown area shamil hai.</p>
+            <div class="card-meta">Krishi Bhumi: 198.05 ha (76.7%)</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Festivals / Sarkari Yojanaein -->
+    <section class="block" id="schemes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Festivals aur Yojanaein</h2>
+          <span>Staniya utsav aur jankari</span>
+        </div>
+        <div class="grid-3" id="schemesContainer">
+          <article class="card">
+            <span class="badge">Festival</span>
+            <h3>Chhattisgarh ke Paramprik Tyohar</h3>
+            <p>Holi, Deepawali, Teej, Hareli, Pola aur Chhath jaise tyohar samudayik sahbhagita aur utsah ke saath manaye jaate hain.</p>
+            <div class="card-meta">Matrodih Samudayik Parampara</div>
+          </article>
+          <article class="card">
+            <span class="badge">Krishi &amp; Gramin</span>
+            <h3>Krishi aur Grameen Vikas</h3>
+            <p>Lagbhag 76.7% bhumi par krishi karyon ke saath gramin aarthik aur samudayik vikas ki jankari yahan update ki ja sakti hai.</p>
+            <div class="card-meta">Kul Kshetrafal: 258.14 Hectare</div>
+          </article>
+          <article class="card">
+            <span class="badge">Shiksha &amp; Samuh</span>
+            <h3>Vidyarthi aur Bachat Samuh</h3>
+            <p>CGBSE Class 1–10 adhyayan ke liye For Learning aur samuh/samiti prabandhan ke liye Gramin Seva Portal upar uplabdh hain.</p>
+            <div class="card-meta">2 Mukhya Portals</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery & Gaon Suvidhayein -->
+    <section class="block" id="directory">
+      <div class="container">
+        <div class="section-head">
+          <h2>Gallery aur Gaon ki Suvidhayein</h2>
+          <span>Padosi gaon aur suvidha vivaran</span>
+        </div>
+        <div class="grid-2" id="directoryContainer">
+          <article class="card">
+            <span class="badge">Kshetra</span>
+            <h3>Durg Tehsil &amp; Gram Panchayat Katro</h3>
+            <p>Matrodih gaon Durg tehsil aur development block mein Gram Panchayat Katro ke antargat sthit hai.</p>
+            <div class="card-meta">Tehsil &amp; Block: Durg</div>
+          </article>
+          <article class="card">
+            <span class="badge">Padosi Gaon</span>
+            <h3>Katro, Risama aur Pauwara</h3>
+            <p>Katro, Risama aur Pauwara Matrodih ke nazdeeki gaon hain.</p>
+            <div class="card-meta">Zila: Durg, Chhattisgarh</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shikayat / Sujhav Form -->
+    <section class="block" id="feedback">
+      <div class="container">
+        <div class="card">
+          <div class="section-head" style="margin-bottom: 12px;">
+            <h2>Shikayat ya Sujhav Bhejein</h2>
+            <span>Seedha record mein darj hoga</span>
+          </div>
+
+          <form id="feedbackForm" class="form-grid">
+            <div class="field">
+              <label for="fbName">Aapka Naam *</label>
+              <input type="text" id="fbName" name="name" required placeholder="Poora naam likhein" />
+            </div>
+
+            <div class="field">
+              <label for="fbPhone">Mobile Number</label>
+              <input type="tel" id="fbPhone" name="phone" placeholder="10 ank ka number" />
+            </div>
+
+            <div class="field full-span">
+              <label for="fbSubject">Vishay</label>
+              <input type="text" id="fbSubject" name="subject" placeholder="Jaise: Sujhav, Safai, Street Light, Yojana" />
+            </div>
+
+            <div class="field full-span">
+              <label for="fbMessage">Sandesh / Vivaran *</label>
+              <textarea id="fbMessage" name="message" rows="3" required placeholder="Apni baat ya sujhav yahan likhein..."></textarea>
+            </div>
+
+            <div class="field full-span">
+              <button type="submit" class="btn btn-dark" id="fbSubmitBtn">Sandesh Bhejein</button>
+              <div class="form-status" id="fbStatus" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 id="footerVillageName" style="margin-bottom: 6px;">Matrodih</h3>
+          <p id="footerAddress" style="font-size: 0.9rem; color: var(--muted);">
+            Gram Panchayat Katro, Tehsil &amp; Block Durg, Dist. Durg, Chhattisgarh - 491107
+          </p>
+          <p style="font-size: 0.88rem; color: var(--muted); margin-top: 6px;">
+            Email: <span id="footerEmail">mohitkumarpatel06.b.tech@gmail.com</span>
+          </p>
+        </div>
+
+        <div>
+          <h3 style="margin-bottom: 8px; font-size: 1rem;">Zaroori Pages &amp; Niyam</h3>
+          <div class="footer-links">
+            <button type="button" data-policy="about">About Us</button>
+            <button type="button" data-policy="contact">Contact Us</button>
+            <button type="button" data-policy="privacy">Privacy Policy</button>
+            <button type="button" data-policy="disclaimer">Disclaimer</button>
+            <button type="button" data-policy="terms">Terms &amp; Conditions</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          <span id="lastSyncText">Cache Status: Ready</span>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" style="color: var(--text); border-color: var(--border);" id="refreshDataBtn">
+          ↻ Refresh Data
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Policy / Info Modal -->
+  <div class="modal-backdrop" id="policyModal" role="dialog" aria-modal="true" aria-labelledby="policyTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="policyTitle">Policy</h3>
+        <button type="button" class="close-btn" id="closePolicyBtn">Band Karein ✕</button>
+      </div>
+      <div class="modal-body" id="policyContent"></div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. GOOGLE APPS SCRIPT WEB APP URL
+    // =========================================================================
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwrhwbtq25YXFNJ9DlPuXXHkh_CQI4DiTVo8NuzqDp3Z7OZJVsFllmC_XF7FxI8J7Ja/exec";
+    const CACHE_STORAGE_KEY = "GAON_PORTAL_CACHE_V1";
+    const CACHE_DURATION_MS = 30 * 60 * 1000; // 30 minutes browser cache
+
+    // Fast Google Drive link helper
+    function optimizeDriveUrl(url) {
+      if (!url) return "";
+      const str = String(url).trim();
+      const match = str.match(/[-\w]{25,}/);
+      if (str.includes("drive.google.com") && match) {
+        return `https://lh3.googleusercontent.com/d/${match[0]}`;
+      }
+      return str;
+    }
+
+    function escapeHtml(text) {
+      return String(text ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // 2. MOBILE DRAWER & POLICY MODALS
+    // =========================================================================
+    const menuToggle = document.getElementById("menuToggle");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = mobileDrawer.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    document.querySelectorAll(".drawer-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileDrawer.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    const policyModal = document.getElementById("policyModal");
+    const policyTitle = document.getElementById("policyTitle");
+    const policyContent = document.getElementById("policyContent");
+    const closePolicyBtn = document.getElementById("closePolicyBtn");
+
+    function getPolicyTexts(email, village, address) {
+      return {
+        about: {
+          title: "About Us",
+          html: `
+            <p><strong>${escapeHtml(village)}</strong> portal ek samudayik jankari aur suvidha manch hai, jiska uddeshya gaon ki zaroori jaankari, soochanaein, sarkari yojanaon ka vivaran aur hamare dono portals tak aasan madhyam pradan karna hai.</p>
+            <p>Prabandhak / Sampark Email: <strong>${escapeHtml(email)}</strong></p>
+          `
+        },
+        contact: {
+          title: "Contact Us",
+          html: `
+            <p>Kisi sujhav, jankari sudhar ya sampark ke liye aap niche diye gaye madhyam ya homepage ke feedback form ka upyog kar sakte hain:</p>
+            <p><strong>Email:</strong> ${escapeHtml(email)}</p>
+            <p><strong>Pata:</strong> ${escapeHtml(address)}</p>
+          `
+        },
+        privacy: {
+          title: "Privacy Policy",
+          html: `
+            <p>Yeh website performance behtar rakhne aur Google Sheet par baar-baar load kam karne ke liye aapke browser ke Local Storage mein non-personal portal data cache karti hai.</p>
+            <p>Future mein yahan Google AdSense ya third-party advertising cookies ka upyog ho sakta hai, jo users ke browsing anubhav ke anusaar vigyapan dikhane mein madad karti hain. Users apne browser settings se cookies manage kar sakte hain.</p>
+          `
+        },
+        disclaimer: {
+          title: "Disclaimer",
+          html: `
+            <p>Yeh ek samudayik jankari portal hai aur kisi sarkari vibhag ya adhikarik sanstha ki aadhikarik website nahi hai. Jansankhya va bhaugolik aankde sarvajanik record/VillageInfo sandarbh par aadharit hain.</p>
+            <p>Yojanaon, niyamon ya aavedan se judi antim pushti ke liye kripya sambandhit sarkari karyalaya ya aadhikarik portal ki jaanch karein.</p>
+          `
+        },
+        terms: {
+          title: "Terms & Conditions",
+          html: `
+            <p>Is portal par di gayi jankari keval samanya samajh aur margdarshan ke liye uplabdh hai. Bahari websites (jaise dono linked portals) ke niyam aur uplabdhata unhi ke adhin hain.</p>
+            <p>Portal ka durupyog ya kisi bhi prakar ki hanikarak gatividhi varjit hai.</p>
+          `
+        }
+      };
+    }
+
+    document.querySelectorAll("[data-policy]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.getAttribute("data-policy");
+        const email = document.getElementById("footerEmail").textContent.trim();
+        const village = document.getElementById("headerVillageName").textContent.trim();
+        const address = document.getElementById("footerAddress").textContent.trim();
+        const policies = getPolicyTexts(email, village, address);
+        const selected = policies[key];
+        if (selected) {
+          policyTitle.textContent = selected.title;
+          policyContent.innerHTML = selected.html;
+          policyModal.classList.add("open");
+        }
+      });
+    });
+
+    closePolicyBtn.addEventListener("click", () => policyModal.classList.remove("open"));
+    policyModal.addEventListener("click", (e) => {
+      if (e.target === policyModal) policyModal.classList.remove("open");
+    });
+
+    // =========================================================================
+    // 3. RENDER DATA ON HOMEPAGE
+    // =========================================================================
+    function renderPortalData(data, sourceLabel) {
+      const cfg = data.config || {};
+
+      const villageName = cfg.village_name || "Matrodih";
+      const tagline = cfg.tagline || "Hamara Gaon, Hamari Pehchan — Matrodih";
+      const email = cfg.contact_email || "mohitkumarpatel06.b.tech@gmail.com";
+      const address = cfg.address || "Gram Panchayat Katro, Tehsil & Block Durg, Dist. Durg, Chhattisgarh - 491107";
+
+      document.title = `Hamara Gaon, Hamari Pehchan — ${villageName}`;
+      document.getElementById("headerVillageName").textContent = villageName;
+      document.getElementById("headerTagline").textContent = tagline;
+      document.getElementById("footerVillageName").textContent = villageName;
+      document.getElementById("footerEmail").textContent = email;
+      document.getElementById("footerAddress").textContent = address;
+      document.getElementById("villageAddressText").textContent = address;
+
+      const initials = villageName
+        .split(/\s+/)
+        .slice(0, 2)
+        .map((w) => w[0] || "")
+        .join("")
+        .toUpperCase() || "M";
+      document.getElementById("brandBadge").textContent = initials;
+
+      if (cfg.welcome_text) {
+        document.getElementById("swagatLineText").textContent = cfg.welcome_text;
+      }
+
+      if (cfg.banner_img && String(cfg.banner_img).trim().startsWith("http")) {
+        const optimizedBanner = optimizeDriveUrl(cfg.banner_img);
+        if (optimizedBanner) {
+          document.getElementById("villageShowcaseImg").src = optimizedBanner;
+        }
+      }
+
+      // 2 Websites + Top/Drawer Buttons
+      if (cfg.site1_name) {
+        document.getElementById("site1Name").textContent = cfg.site1_name;
+        document.getElementById("navSite1Link").textContent = cfg.site1_name;
+        document.getElementById("drawerSite1Link").textContent = cfg.site1_name;
+      }
+      if (cfg.site1_desc) document.getElementById("site1Desc").textContent = cfg.site1_desc;
+      if (cfg.site1_url) {
+        document.getElementById("site1Link").href = cfg.site1_url;
+        document.getElementById("navSite1Link").href = cfg.site1_url;
+        document.getElementById("drawerSite1Link").href = cfg.site1_url;
+      }
+
+      if (cfg.site2_name) {
+        document.getElementById("site2Name").textContent = cfg.site2_name;
+        document.getElementById("navSite2Link").textContent = cfg.site2_name;
+        document.getElementById("drawerSite2Link").textContent = cfg.site2_name;
+      }
+      if (cfg.site2_desc) document.getElementById("site2Desc").textContent = cfg.site2_desc;
+      if (cfg.site2_url) {
+        document.getElementById("site2Link").href = cfg.site2_url;
+        document.getElementById("navSite2Link").href = cfg.site2_url;
+        document.getElementById("drawerSite2Link").href = cfg.site2_url;
+      }
+
+      // Stats & About
+      if (cfg.population) document.getElementById("statVillagers").textContent = cfg.population;
+      if (cfg.families) document.getElementById("statFamilies").textContent = cfg.families;
+      if (cfg.literacy_rate) document.getElementById("statLiteracy").textContent = cfg.literacy_rate;
+      if (cfg.area) document.getElementById("statArea").textContent = cfg.area;
+      if (cfg.about_village) {
+        document.getElementById("aboutVillageText").textContent = cfg.about_village;
+      }
+
+      // Notices
+      const notices = Array.isArray(data.notices) ? data.notices.slice(0, 6) : [];
+      const noticesEl = document.getElementById("noticesContainer");
+      if (notices.length > 0) {
+        noticesEl.innerHTML = notices.map((item) => `
+          <article class="card">
+            <span class="badge">${escapeHtml(item.category || "Soochana")}</span>
+            <h3>${escapeHtml(item.title || "Soochana")}</h3>
+            <p>${escapeHtml(item.summary || item.details || "")}</p>
+            <div class="card-meta">${escapeHtml(item.date || "")}</div>
+          </article>
+        `).join("");
+      }
+
+      // Schemes / Festivals
+      const schemes = Array.isArray(data.schemes) ? data.schemes.slice(0, 6) : [];
+      const schemesEl = document.getElementById("schemesContainer");
+      if (schemes.length > 0) {
+        schemesEl.innerHTML = schemes.map((item) => `
+          <article class="card">
+            <span class="badge">${escapeHtml(item.category || "Yojana")}</span>
+            <h3>${escapeHtml(item.title || "Yojana")}</h3>
+            <p>${escapeHtml(item.short_desc || item.full_article || "")}</p>
+            ${item.eligibility ? `<div class="card-meta">Patrata: ${escapeHtml(item.eligibility)}</div>` : ""}
+          </article>
+        `).join("");
+      }
+
+      // Directory & Members
+      const dirItems = Array.isArray(data.directory) ? data.directory : [];
+      const memItems = Array.isArray(data.members) ? data.members : [];
+      const combinedDir = [
+        ...dirItems.map((d) => ({
+          tag: d.type || "Suvidha",
+          title: d.name || "Suvidha",
+          desc: d.location_info || "",
+          meta: d.timing ? `Samay: ${d.timing}` : ""
+        })),
+        ...memItems.map((m) => ({
+          tag: m.group_type || "Sampark",
+          title: `${m.name || ""} ${m.role ? `(${m.role})` : ""}`.trim(),
+          desc: m.ward_or_dept || "",
+          meta: m.phone ? `Sampark: ${m.phone}` : ""
+        }))
+      ].slice(0, 6);
+
+      const dirEl = document.getElementById("directoryContainer");
+      if (combinedDir.length > 0) {
+        dirEl.innerHTML = combinedDir.map((item) => `
+          <article class="card">
+            <span class="badge">${escapeHtml(item.tag)}</span>
+            <h3>${escapeHtml(item.title)}</h3>
+            <p>${escapeHtml(item.desc)}</p>
+            ${item.meta ? `<div class="card-meta">${escapeHtml(item.meta)}</div>` : ""}
+          </article>
+        `).join("");
+      }
+
+      const syncTime = data.updated_at ? new Date(data.updated_at).toLocaleTimeString() : new Date().toLocaleTimeString();
+      document.getElementById("lastSyncText").textContent = `${sourceLabel} | Sync: ${syncTime}`;
+    }
+
+    // =========================================================================
+    // 4. CACHE + FETCH LOGIC (ZERO EXTRA LOAD ON SHEET)
+    // =========================================================================
+    function readBrowserCache() {
+      try {
+        const raw = localStorage.getItem(CACHE_STORAGE_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        if (!parsed.savedAt || !parsed.payload) return null;
+        return parsed;
+      } catch {
+        return null;
+      }
+    }
+
+    function writeBrowserCache(payload) {
+      try {
+        localStorage.setItem(CACHE_STORAGE_KEY, JSON.stringify({
+          savedAt: Date.now(),
+          payload
+        }));
+      } catch {
+        // Ignore storage quota issues
+      }
+    }
+
+    async function loadPortalData(forceRefresh = false) {
+      const cached = readBrowserCache();
+      const isFresh = cached && (Date.now() - cached.savedAt < CACHE_DURATION_MS);
+
+      if (cached && !forceRefresh) {
+        renderPortalData(cached.payload, isFresh ? "Local Cache (Fast)" : "Stale Cache");
+        if (isFresh) return;
+      }
+
+      if (!APPS_SCRIPT_URL) {
+        document.getElementById("lastSyncText").textContent = "APPS_SCRIPT_URL set karein (Default View)";
+        return;
+      }
+
+      try {
+        const url = forceRefresh
+          ? `${APPS_SCRIPT_URL}${APPS_SCRIPT_URL.includes("?") ? "&" : "?"}action=refresh`
+          : APPS_SCRIPT_URL;
+
+        const res = await fetch(url, { method: "GET" });
+        const json = await res.json();
+
+        if (json && json.status === "success") {
+          writeBrowserCache(json);
+          renderPortalData(json, forceRefresh ? "Live Refresh" : "Live Sheet");
+        }
+      } catch (err) {
+        if (!cached) {
+          document.getElementById("lastSyncText").textContent = "Matrodih Default Data Active";
+        }
+      }
+    }
+
+    document.getElementById("refreshDataBtn").addEventListener("click", () => {
+      loadPortalData(true);
+    });
+
+    // =========================================================================
+    // 5. FEEDBACK FORM SUBMIT
+    // =========================================================================
+    const feedbackForm = document.getElementById("feedbackForm");
+    const fbStatus = document.getElementById("fbStatus");
+    const fbSubmitBtn = document.getElementById("fbSubmitBtn");
+
+    feedbackForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!APPS_SCRIPT_URL) {
+        fbStatus.style.color = "#b91c1c";
+        fbStatus.textContent = "Pehle APPS_SCRIPT_URL configure karein.";
+        return;
+      }
+
+      const payload = {
+        name: document.getElementById("fbName").value.trim(),
+        phone: document.getElementById("fbPhone").value.trim(),
+        subject: document.getElementById("fbSubject").value.trim(),
+        message: document.getElementById("fbMessage").value.trim()
+      };
+
+      fbSubmitBtn.disabled = true;
+      fbSubmitBtn.textContent = "Bheja ja raha hai...";
+      fbStatus.textContent = "";
+
+      try {
+        const res = await fetch(APPS_SCRIPT_URL, {
+          method: "POST",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify(payload)
+        });
+        const result = await res.json();
+
+        if (result.status === "success") {
+          fbStatus.style.color = "#15803d";
+          fbStatus.textContent = result.message || "Sandesh safaltapoorvak darj ho gaya hai.";
+          feedbackForm.reset();
+        } else {
+          fbStatus.style.color = "#b91c1c";
+          fbStatus.textContent = result.message || "Sandesh bhejne mein samasya aayi.";
+        }
+      } catch {
+        fbStatus.style.color = "#b91c1c";
+        fbStatus.textContent = "Network error aaya. Kripya dobara koshish karein.";
+      } finally {
+        fbSubmitBtn.disabled = false;
+        fbSubmitBtn.textContent = "Sandesh Bhejein";
+      }
+    });
+
+    loadPortalData(false);
+  </script>
+</body>
+</html>
